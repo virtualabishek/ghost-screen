@@ -1,0 +1,6 @@
+{
+  "name": "Ghost Touch Blocker",
+  "description": "Automatically detects malfunctioning touchscreen ghost-touch coordinates via 15-second DBSCAN calibration and blocks them with a precision foreground overlay service, including MIUI setup guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

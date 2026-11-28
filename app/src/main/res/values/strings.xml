@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Ghost Touch Blocker</string>
+    <string name="calibration_activity_label">Ghost Touch Calibration</string>
+
+    <!-- Notification strings -->
+    <string name="notification_channel_name">Ghost Touch Shield</string>
+    <string name="notification_channel_description">Keeps touch-blocking overlays active over defective display areas.</string>
+    <string name="notification_title_active">Ghost Touch Blocker Active</string>
+    <string name="notification_body_zones">Blocking %1$d active zone(s) • %2$s</string>
+    <string name="notification_mode_debug">Debug Red Overlay</string>
+    <string name="notification_mode_transparent">Invisible Shield</string>
+    <string name="notification_action_stop">Stop Blocker</string>
+
+    <!-- Onboarding strings -->
+    <string name="onboarding_title">Setup &amp; Permissions</string>
+    <string name="onboarding_subtitle">Complete each required step in order so overlays stay active and survive background limits.</string>
+    <string name="onboarding_step_overlay_title">Display Over Other Apps</string>
+    <string name="onboarding_step_overlay_desc">Allows placing invisible touch-blocking shields above defective display pixels.</string>
+    <string name="onboarding_step_notifications_title">Notification Permission</string>
+    <string name="onboarding_step_notifications_desc">Required on Android 13+ so the foreground shield service can run persistently.</string>
+    <string name="onboarding_step_battery_title">Ignore Battery Optimizations</string>
+    <string name="onboarding_step_battery_desc">Prevents Android from putting the touch-blocking service to sleep in the background.</string>
+    <string name="onboarding_step_miui_autostart_title">MIUI Autostart</string>
+    <string name="onboarding_step_miui_autostart_desc">Enable Autostart for Ghost Touch Blocker so MIUI allows the shield to start on boot and restart after kills.</string>
+    <string name="onboarding_step_miui_popup_title">MIUI Background Pop-ups</string>
+    <string name="onboarding_step_miui_popup_desc">Enable \"Display pop-up windows while running in the background\" and \"Display pop-up window\" under Other permissions.</string>
+    <string name="onboarding_step_miui_recents_title">Lock App in Recents</string>
+    <string name="onboarding_step_miui_recents_desc">Open the Recents switcher, long-press (or swipe down on) Ghost Touch Blocker, and tap the Padlock icon so MIUI cleaner will not kill the service.</string>
+    <string name="onboarding_status_granted">Granted</string>
+    <string name="onboarding_status_not_granted">Not Granted</string>
+    <string name="onboarding_status_confirmed">Confirmed</string>
+    <string name="onboarding_status_pending">Action Required</string>
+    <string name="onboarding_action_open_settings">Open Settings</string>
+    <string name="onboarding_action_grant_permission">Grant Permission</string>
+    <string name="onboarding_action_done">Done</string>
+    <string name="onboarding_action_continue">Continue to Calibration</string>
+    <string name="onboarding_action_finish">Enter Dashboard</string>
+
+    <!-- Calibration strings -->
+    <string name="calibration_detecting_headline">Do not touch the screen.</string>
+    <string name="calibration_detecting_subtitle">Detecting for %1$d seconds…</string>
+    <string name="calibration_cancel_hint">Press Back to cancel scan</string>
+    <string name="calibration_review_title">Calibration Results</string>
+    <string name="calibration_none_detected_title">No Ghost Touches Detected</string>
+    <string name="calibration_none_detected_desc">No clusters with 5 or more events were recorded in 15 seconds. You can re-run detection, tap the screen preview to place a zone manually, or add the default Redmi 9 hotspot (x=150, y=327, r=100).</string>
+    <string name="calibration_add_default_zone">Add Default (150, 327)</string>
+    <string name="calibration_add_manual">Add Zone Manually</string>
+    <string name="calibration_manual_active_hint">Tap anywhere on the screen preview to place a new block zone</string>
+    <string name="calibration_rerun">Re-run Detection</string>
+    <string name="calibration_save_apply">Save &amp; Apply Zones</string>
+
+    <!-- Dashboard strings -->
+    <string name="dashboard_shield_active">Shield Active</string>
+    <string name="dashboard_shield_inactive">Shield Off</string>
+    <string name="dashboard_calibrate_cta">Auto-Detect Ghost Touches</string>
+    <string name="dashboard_debug_mode_title">Debug Red Overlay</string>
+    <string name="dashboard_debug_mode_desc">Tints blocked zones translucent red (25% alpha) to verify alignment with Pointer location.</string>
+    <string name="dashboard_boot_title">Start on Boot</string>
+    <string name="dashboard_boot_desc">Automatically restore touch shields after device reboot or app update.</string>
+    <string name="dashboard_landscape_title">Auto-Map in Landscape</string>
+    <string name="dashboard_landscape_desc">Rotate zone coordinates with the display so the physical defective glass area stays covered.</string>
+    <string name="dashboard_test_mode_title">Live Touch Test Mode</string>
+    <string name="dashboard_test_mode_desc">Display real-time swallowed touch counters per overlay zone.</string>
+    <string name="dashboard_permissions_header">Permissions &amp; System Health</string>
+    <string name="dashboard_zones_header">Blocked Zones</string>
+    <string name="dashboard_reopen_wizard">Setup Wizard</string>
+    <string name="dashboard_reset_counts">Reset Counters</string>
+</resources>
